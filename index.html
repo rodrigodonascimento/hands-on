@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn CSS</title>
+    <link rel="shortcut icon" href="./assets/favicon/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <img src="./assets/images/logo.png" alt="Logo da Empresa">
+            <h1>LearnCSS</h1>
+            <div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <div>
+                <h2>Learn Modern Web Design</h2>
+                <p>Master HTML, CSS and responsive design with our comprehensive educational platform. Build beautiful,
+                    functional websites from scratch using semantic markup and modern CSS techiniques.</p>
+                <button type="button">Get Started</button>
+            </div>
+            <img src="./assets/images/software-developer.jpg" alt="Imagem de um desenvolvedor de software">
+        </section>
+
+        <section id="services" class="services-background-color">
+            <h2>What You'll Learn</h2>
+            <p>Our comprehensive curriculum covers all essential web development skills</p>
+            <div id="cards" class="shadow-cards">
+                <div id="html" class="cards-layout">
+                    <div class="svg-image">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            data-fg-d3bl59="0.8:5.63071:/src/app/App.tsx:105:19:5145:247:e:svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                                data-fg-d3bl60="0.8:5.63071:/src/app/App.tsx:106:21:5256:111:e:path"></path>
+                        </svg>
+                    </div>
+                    <h3>HTML Fundamentals</h3>
+                    <p>Build solid foundations with semantic HTML structure and accessibility best pratices.</p>
+                    <ul>
+                        <li>Semantic elements</li>
+                        <li>Forms and validation</li>
+                        <li>Accessibility (ARIA)</li>
+                    </ul>
+                </div>
+                <div id="css" class="cards-layout">
+                    <div class="svg-image">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            data-fg-d3bl78="0.8:5.63071:/src/app/App.tsx:134:19:6805:402:e:svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"
+                                data-fg-d3bl79="0.8:5.63071:/src/app/App.tsx:135:21:6916:266:e:path"></path>
+                        </svg>
+                    </div>
+                    <h3>Modern CSS</h3>
+                    <p>Master Layout systems, animations and responsive design techniques.</p>
+                    <ul>
+                        <li>Flex & Grid</li>
+                        <li>Animations & transitions</li>
+                        <li>Custom properties</li>
+                    </ul>
+                </div>
+                <div id="responsive" class="cards-layout">
+                    <div class="svg-image">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            data-fg-d3bl97="0.8:5.63071:/src/app/App.tsx:163:19:8597:285:e:svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+                                data-fg-d3bl98="0.8:5.63071:/src/app/App.tsx:164:21:8708:149:e:path"></path>
+                        </svg>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Create websites that work beautifully on all devices and screen sizes.</p>
+                    <ul>
+                        <li>Mobile-first approach</li>
+                        <li>Media queries</li>
+                        <li>Responsive images</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing">
+            <h2>Choose Your Plan</h2>
+            <p>Flexible pricing options for every learning journey</p>
+            <div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Plan</th>
+                            <th scope="col">Features</th>
+                            <th scope="col">Price</th>
+                            <th scope="col">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Basic<br><small>For beginners</small></th>
+                            <td>HTML & CSS Basics, 10 Projects</td>
+                            <td>$9<br><small>per month</small></td>
+                            <td><button>Select Plan</button></td>
+                        </tr>
+                        <tr class="selected">
+                            <th>Pro <span>Popular</span><br><small>Most popular</small></th>
+                            <td>Everything + Advanced CSS, 50 Projects</td>
+                            <td>$29<br><small>per month</small></td>
+                            <td><button>Select Plan</button></td>
+                        </tr>
+                        <tr>
+                            <th>Enterprise<br><small>For teams</small></th>
+                            <td>All features + team colaboration</td>
+                            <td>$99<br><small>per month</small></td>
+                            <td><button>Select Plan</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="success-stories">
+            <h2>Students Success Stories</h2>
+            <p>Hear from our community of learners</p>
+            <div id="success-stories-cards">
+                <div class="story-card">
+                    <div>
+                        <!-- <img src="./assets/images/female-avatar.png" alt="Avatar feminino"> -->
+                        <div id="sarah-id" class="layout-id-card">SJ</div>
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <small>Frontend Developer</small>
+                        </div>
+                    </div>
+                    <div id="sarah-comment" class="quote-comment">
+                        <svg class="absolute -top-2 -left-2 w-8 h-8 text-blue-200" fill="currentColor"
+                            viewBox="0 0 24 24" data-fg-d3bl211="0.8:5.63071:/src/app/App.tsx:312:19:16382:378:e:svg">
+                            <path
+                                d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"
+                                data-fg-d3bl212="0.8:5.63071:/src/app/App.tsx:313:21:16506:229:e:path"></path>
+                        </svg>
+                        <p>This course tranformed my understanding of web development. The practial opproach and clear
+                            explanations made complex concepts easy to grap. Highly recommended!</p>
+                    </div>
+                </div>
+
+                <div class="story-card">
+                    <div>
+                        <!-- <img src="./assets/images/male-avatar.png" alt="Avatar masculino"> -->
+                        <div id="michael-id" class="layout-id-card">MC</div>
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <small>UX Designer</small>
+                        </div>
+                    </div>
+                    <div id="michael-comment" class="quote-comment">
+                        <svg class="absolute -top-2 -left-2 w-8 h-8 text-blue-200" fill="currentColor"
+                            viewBox="0 0 24 24" data-fg-d3bl211="0.8:5.63071:/src/app/App.tsx:312:19:16382:378:e:svg">
+                            <path
+                                d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"
+                                data-fg-d3bl212="0.8:5.63071:/src/app/App.tsx:313:21:16506:229:e:path"></path>
+                        </svg>
+                        <p>As a designer transitioning to code, this platform bridged the gap perfectly. The responsive
+                            design modules were particularly valuable for my career growth.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>Have questions? We'd love to hear from you.</p>
+            <form action="#">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" class="layout-fields" placeholder="John Doe">
+
+                <label for="address">Email Address</label>
+                <input type="email" id="address" class="layout-fields" placeholder="john@example.com">
+
+                <label for="message">Your Message</label>
+                <textarea name="message" id="message" class="layout-fields" rows="10" cols="10"
+                    placeholder="Tell us what you'd like to learn..."></textarea>
+
+                <button type="button">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LearnCSS. All rights reserved.</p>
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Services</a></li>
+            <li><a href="https://x.com/">Twitter</a></li>
+            <li><a href="https://github.com/">GitHub</a></li>
+        </ul>
+    </footer>
+</body>
+
+</html>
