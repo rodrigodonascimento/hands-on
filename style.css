@@ -256,10 +256,6 @@ main #pricing table thead tr {
     color: #FFF;
 }
 
-main #pricing talbe tr:first-child {
-    border-radius: 20px;
-}
-
 main #pricing table tr {
     background-color: #FFF;
     border-top: 1px solid #dbdfe0;
